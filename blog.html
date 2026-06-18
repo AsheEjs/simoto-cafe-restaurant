@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>وبلاگ — سیموتو</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-name">سیموتو</span>
+      <span class="logo-tagline">رستوران سنتی ایرانی</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">خانه</a></li>
+      <li><a href="menu.html">منو</a></li>
+      <li><a href="about.html">درباره ما</a></li>
+      <li><a href="gallery.html">گالری</a></li>
+      <li><a href="blog.html" class="active">وبلاگ</a></li>
+    </ul>
+    <div class="nav-reserve"><a href="reservations.html" class="btn btn-primary">رزرو میز</a></div>
+    <button class="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-nav">
+  <button class="close-btn"><i class="fas fa-times"></i></button>
+  <a href="index.html">خانه</a><a href="menu.html">منو</a><a href="about.html">درباره ما</a>
+  <a href="gallery.html">گالری</a><a href="blog.html">وبلاگ</a><a href="reservations.html">رزرو میز</a>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://loremflickr.com/1800/600/cooking,food,kitchen?lock=206')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <h1>وبلاگ</h1>
+    <p>داستان‌ها، دستورها و فرهنگ غذایی ایران</p>
+    <div class="breadcrumb"><a href="index.html">خانه</a><span>/</span><span>وبلاگ</span></div>
+  </div>
+</div>
+
+<section class="blog-section section">
+  <div class="container">
+    <!-- Featured Post -->
+    <div id="featuredPost" class="reveal"></div>
+    <!-- Blog Grid -->
+    <div class="blog-grid reveal" id="blogGrid"></div>
+  </div>
+</section>
+
+<!-- Post Modal / Overlay -->
+<div class="menu-modal" id="postModal">
+  <div class="modal-backdrop" id="postBackdrop"></div>
+  <div class="modal-content" style="max-width:700px;grid-template-columns:1fr;">
+    <button class="modal-close" id="postClose"><i class="fas fa-times"></i></button>
+    <div class="modal-body" style="padding:2.5rem;max-height:85vh;overflow-y:auto;">
+      <div class="post-meta" id="postMeta"></div>
+      <h2 id="postTitle" style="margin-bottom:1rem;"></h2>
+      <img id="postImg" src="" alt="" style="width:100%;border-radius:14px;margin-bottom:1.5rem;max-height:300px;object-fit:cover;" />
+      <p id="postContent" style="line-height:2;color:var(--bark);"></p>
+      <div style="margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--cream-dark);">
+        <a href="reservations.html" class="btn btn-primary">رزرو میز <i class="fas fa-calendar-check"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="cta-section">
+  <div class="container">
+    <h2 class="reveal">دوست داری این طعم‌ها رو تجربه کنی؟</h2>
+    <p class="reveal">بیا و خودت بچش!</p>
+    <div class="reveal"><a href="reservations.html" class="btn btn-gold">رزرو میز <i class="fas fa-calendar-plus"></i></a></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-name">سیموتو</div>
+        <p>جایی که هر وعده، حس خانه رو داره.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-telegram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>لینک‌های سریع</h4>
+        <ul><li><a href="index.html">خانه</a></li><li><a href="menu.html">منو</a></li><li><a href="about.html">درباره ما</a></li><li><a href="gallery.html">گالری</a></li><li><a href="blog.html">وبلاگ</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>دسته‌بندی منو</h4>
+        <ul><li><a href="menu.html">پیش‌غذا</a></li><li><a href="menu.html">غذای اصلی</a></li><li><a href="menu.html">دسر</a></li><li><a href="menu.html">نوشیدنی</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>تماس با ما</h4>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i> خیابان ولیعصر، تهران</div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i> ۰۲۱-۸۸۸۸۴۴۴۴</div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i> ش تا پ: ۱۱ صبح - ۱۱ شب</div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© ۱۴۰۳ سیموتو. تمام حقوق محفوظ است.</p></div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>
+  const posts = HH.blog.get();
+  const featured = posts.find(p => p.featured) || posts[0];
+  const rest = posts.filter(p => p.id !== featured.id);
+
+  // Featured post
+  document.getElementById('featuredPost').innerHTML = `
+    <div class="featured-post" onclick="openPost(${featured.id})">
+      <div class="featured-post-img"><img src="${featured.image}" alt="${featured.title}" loading="lazy"/></div>
+      <div class="featured-post-body">
+        <div class="post-meta">
+          <span class="post-cat">${featured.category}</span>
+          <span><i class="fas fa-calendar" style="color:var(--rust)"></i> ${featured.date}</span>
+        </div>
+        <h2>${featured.title}</h2>
+        <p>${featured.excerpt}</p>
+        <span class="read-more">ادامه مطلب <i class="fas fa-arrow-left"></i></span>
+      </div>
+    </div>`;
+
+  // Blog grid
+  const grid = document.getElementById('blogGrid');
+  rest.forEach(post => {
+    grid.innerHTML += `
+      <div class="blog-card" onclick="openPost(${post.id})">
+        <div class="blog-card-img"><img src="${post.image}" alt="${post.title}" loading="lazy"/></div>
+        <div class="blog-card-body">
+          <div class="post-meta" style="margin-bottom:.8rem;">
+            <span class="post-cat">${post.category}</span>
+            <span style="font-size:.8rem;color:var(--bark);">${post.date}</span>
+          </div>
+          <h3>${post.title}</h3>
+          <p>${post.excerpt}</p>
+          <span class="read-more">ادامه مطلب <i class="fas fa-arrow-left"></i></span>
+        </div>
+      </div>`;
+  });
+
+  // Modal
+  function openPost(id) {
+    const post = posts.find(p => p.id === id);
+    if (!post) return;
+    document.getElementById('postTitle').textContent = post.title;
+    document.getElementById('postImg').src = post.image;
+    document.getElementById('postImg').alt = post.title;
+    document.getElementById('postContent').textContent = post.content + ' این مقاله بخشی از تلاش ما برای به اشتراک گذاشتن دانش آشپزی ایرانی با شماست. امیدواریم لذت برده باشید.';
+    document.getElementById('postMeta').innerHTML = `<span class="post-cat">${post.category}</span><span><i class="fas fa-calendar" style="color:var(--rust)"></i> ${post.date}</span>`;
+    document.getElementById('postModal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  document.getElementById('postClose').addEventListener('click', () => {
+    document.getElementById('postModal').classList.remove('open');
+    document.body.style.overflow = '';
+  });
+  document.getElementById('postBackdrop').addEventListener('click', () => {
+    document.getElementById('postModal').classList.remove('open');
+    document.body.style.overflow = '';
+  });
+</script>
+</body>
+</html>

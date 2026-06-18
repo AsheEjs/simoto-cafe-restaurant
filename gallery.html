@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>گالری — سیموتو</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-name">سیموتو</span>
+      <span class="logo-tagline">رستوران سنتی ایرانی</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">خانه</a></li>
+      <li><a href="menu.html">منو</a></li>
+      <li><a href="about.html">درباره ما</a></li>
+      <li><a href="gallery.html" class="active">گالری</a></li>
+      <li><a href="blog.html">وبلاگ</a></li>
+    </ul>
+    <div class="nav-reserve"><a href="reservations.html" class="btn btn-primary">رزرو میز</a></div>
+    <button class="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-nav">
+  <button class="close-btn"><i class="fas fa-times"></i></button>
+  <a href="index.html">خانه</a><a href="menu.html">منو</a><a href="about.html">درباره ما</a>
+  <a href="gallery.html">گالری</a><a href="blog.html">وبلاگ</a><a href="reservations.html">رزرو میز</a>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://loremflickr.com/1800/600/food,photography,table?lock=204')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <h1>گالری تصاویر</h1>
+    <p>لحظاتی که ماندگار می‌شوند</p>
+    <div class="breadcrumb"><a href="index.html">خانه</a><span>/</span><span>گالری</span></div>
+  </div>
+</div>
+
+<section class="gallery-section section">
+  <div class="container">
+    <!-- Filter Buttons -->
+    <div class="gallery-filter reveal">
+      <button class="filter-btn active" data-filter="all">همه</button>
+      <button class="filter-btn" data-filter="غذا">غذا</button>
+      <button class="filter-btn" data-filter="فضا">فضا</button>
+      <button class="filter-btn" data-filter="نوشیدنی">نوشیدنی</button>
+      <button class="filter-btn" data-filter="تیم">تیم</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid reveal" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lbClose"><i class="fas fa-times"></i></button>
+  <button class="lightbox-prev" id="lbPrev"><i class="fas fa-chevron-right"></i></button>
+  <img id="lbImg" src="" alt="" />
+  <button class="lightbox-next" id="lbNext"><i class="fas fa-chevron-left"></i></button>
+</div>
+
+<section class="cta-section">
+  <div class="container">
+    <h2 class="reveal">خودتان بیایید و این لحظات را تجربه کنید</h2>
+    <p class="reveal">میز خودتان را رزرو کنید.</p>
+    <div class="reveal"><a href="reservations.html" class="btn btn-gold">رزرو میز <i class="fas fa-calendar-plus"></i></a></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-name">سیموتو</div>
+        <p>جایی که هر وعده، حس خانه رو داره.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-telegram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>لینک‌های سریع</h4>
+        <ul><li><a href="index.html">خانه</a></li><li><a href="menu.html">منو</a></li><li><a href="about.html">درباره ما</a></li><li><a href="gallery.html">گالری</a></li><li><a href="blog.html">وبلاگ</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>دسته‌بندی منو</h4>
+        <ul><li><a href="menu.html">پیش‌غذا</a></li><li><a href="menu.html">غذای اصلی</a></li><li><a href="menu.html">دسر</a></li><li><a href="menu.html">نوشیدنی</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>تماس با ما</h4>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i> خیابان ولیعصر، تهران</div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i> ۰۲۱-۸۸۸۸۴۴۴۴</div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i> ش تا پ: ۱۱ صبح - ۱۱ شب</div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© ۱۴۰۳ سیموتو. تمام حقوق محفوظ است.</p></div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>
+  const gallery = HH.gallery.get();
+  let visibleItems = [...gallery];
+  let lbIndex = 0;
+  const grid = document.getElementById('galleryGrid');
+
+  function renderGallery(items) {
+    grid.innerHTML = '';
+    items.forEach((item, idx) => {
+      grid.innerHTML += `
+        <div class="gallery-item" data-cat="${item.category}" data-idx="${idx}">
+          <img src="${item.image}" alt="${item.caption}" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+        </div>`;
+    });
+    grid.querySelectorAll('.gallery-item').forEach(el => {
+      el.addEventListener('click', () => openLightbox(parseInt(el.dataset.idx)));
+    });
+  }
+  renderGallery(gallery);
+
+  // Filter
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      visibleItems = filter === 'all' ? [...gallery] : gallery.filter(i => i.category === filter);
+      renderGallery(visibleItems);
+    });
+  });
+
+  // Lightbox
+  function openLightbox(idx) {
+    lbIndex = idx;
+    document.getElementById('lbImg').src = visibleItems[idx].image;
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  document.getElementById('lbClose').addEventListener('click', () => {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  });
+  document.getElementById('lbPrev').addEventListener('click', () => {
+    lbIndex = (lbIndex - 1 + visibleItems.length) % visibleItems.length;
+    document.getElementById('lbImg').src = visibleItems[lbIndex].image;
+  });
+  document.getElementById('lbNext').addEventListener('click', () => {
+    lbIndex = (lbIndex + 1) % visibleItems.length;
+    document.getElementById('lbImg').src = visibleItems[lbIndex].image;
+  });
+  document.addEventListener('keydown', e => {
+    const lb = document.getElementById('lightbox');
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') lb.classList.remove('open'), document.body.style.overflow = '';
+    if (e.key === 'ArrowRight') document.getElementById('lbPrev').click();
+    if (e.key === 'ArrowLeft')  document.getElementById('lbNext').click();
+  });
+</script>
+</body>
+</html>

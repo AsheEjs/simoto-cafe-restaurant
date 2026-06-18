@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>رزرو میز — سیموتو</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-name">سیموتو</span>
+      <span class="logo-tagline">رستوران سنتی ایرانی</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">خانه</a></li>
+      <li><a href="menu.html">منو</a></li>
+      <li><a href="about.html">درباره ما</a></li>
+      <li><a href="gallery.html">گالری</a></li>
+      <li><a href="blog.html">وبلاگ</a></li>
+    </ul>
+    <div class="nav-reserve"><a href="reservations.html" class="btn btn-primary">رزرو میز</a></div>
+    <button class="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-nav">
+  <button class="close-btn"><i class="fas fa-times"></i></button>
+  <a href="index.html">خانه</a><a href="menu.html">منو</a><a href="about.html">درباره ما</a>
+  <a href="gallery.html">گالری</a><a href="blog.html">وبلاگ</a><a href="reservations.html">رزرو میز</a>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://loremflickr.com/1800/600/restaurant,dining,table?lock=205')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <h1>رزرو میز</h1>
+    <p>یک شب خاص را برنامه‌ریزی کنید</p>
+    <div class="breadcrumb"><a href="index.html">خانه</a><span>/</span><span>رزرو میز</span></div>
+  </div>
+</div>
+
+<section class="reservations-section section">
+  <div class="container">
+    <div class="reservations-grid">
+
+      <!-- Info Column -->
+      <div class="reveal">
+        <div class="info-card">
+          <h4><i class="fas fa-clock"></i> ساعات کار</h4>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-calendar-week"></i></div>
+            <div>
+              <h5>شنبه تا پنجشنبه</h5>
+              <p>۱۱ صبح تا ۱۱ شب</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-calendar-day"></i></div>
+            <div>
+              <h5>جمعه</h5>
+              <p>۱۲ ظهر تا ۱۲ شب</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h4><i class="fas fa-map-marker-alt"></i> آدرس و تماس</h4>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-location-dot"></i></div>
+            <div>
+              <h5>آدرس</h5>
+              <p>خیابان ولیعصر، پلاک ۲۴، تهران</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h5>تلفن</h5>
+              <p>۰۲۱-۸۸۸۸۴۴۴۴</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fab fa-telegram"></i></div>
+            <div>
+              <h5>تلگرام</h5>
+              <p>@atashoasal</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h4><i class="fas fa-info-circle"></i> نکات مهم</h4>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-star"></i></div>
+            <div>
+              <h5>رزرو VIP</h5>
+              <p>برای رویدادهای خاص با ما تماس بگیرید</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h5>زمان رزرو</h5>
+              <p>حداقل ۲ ساعت قبل از مراجعه</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form Column -->
+      <div class="reservation-form-card reveal">
+        <h3>فرم رزرو میز</h3>
+        <form id="reservationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>نام و نام خانوادگی *</label>
+              <input type="text" name="name" placeholder="مثلاً: علی رضایی" required />
+            </div>
+            <div class="form-group">
+              <label>شماره تماس *</label>
+              <input type="tel" name="phone" placeholder="۰۹۱۲۱۲۳۴۵۶۷" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>تاریخ مراجعه *</label>
+              <input type="date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label>ساعت مراجعه *</label>
+              <select name="time" required>
+                <option value="">انتخاب کنید</option>
+                <option>۱۱:۰۰</option>
+                <option>۱۲:۰۰</option>
+                <option>۱۳:۰۰</option>
+                <option>۱۴:۰۰</option>
+                <option>۱۵:۰۰</option>
+                <option>۱۷:۰۰</option>
+                <option>۱۸:۰۰</option>
+                <option>۱۹:۰۰</option>
+                <option>۲۰:۰۰</option>
+                <option>۲۱:۰۰</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>تعداد نفرات *</label>
+            <select name="guests" required>
+              <option value="">انتخاب کنید</option>
+              <option>۱ نفر</option>
+              <option>۲ نفر</option>
+              <option>۳ نفر</option>
+              <option>۴ نفر</option>
+              <option>۵ نفر</option>
+              <option>۶ نفر</option>
+              <option>بیش از ۶ نفر</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>مناسبت (اختیاری)</label>
+            <select name="occasion">
+              <option value="">بدون مناسبت خاص</option>
+              <option>تولد</option>
+              <option>سالگرد ازدواج</option>
+              <option>جشن خانوادگی</option>
+              <option>جلسه کاری</option>
+              <option>دورهمی دوستانه</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>توضیحات اضافه</label>
+            <textarea name="notes" placeholder="آیا نیاز خاصی دارید؟ مثلاً: صندلی ویژه، آلرژی غذایی و..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:.5rem;">
+            ثبت رزرو <i class="fas fa-calendar-check"></i>
+          </button>
+        </form>
+
+        <div class="form-success" id="formSuccess">
+          <i class="fas fa-circle-check"></i>
+          <h3>رزرو شما با موفقیت ثبت شد!</h3>
+          <p style="margin-top:.8rem;color:var(--bark);">به زودی تیم ما با شماره تماستان تأیید رزرو را اطلاع می‌دهد.</p>
+          <a href="menu.html" class="btn btn-primary" style="margin-top:1.5rem;">مشاهده منو</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-name">سیموتو</div>
+        <p>جایی که هر وعده، حس خانه رو داره.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-telegram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>لینک‌های سریع</h4>
+        <ul><li><a href="index.html">خانه</a></li><li><a href="menu.html">منو</a></li><li><a href="about.html">درباره ما</a></li><li><a href="gallery.html">گالری</a></li><li><a href="blog.html">وبلاگ</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>دسته‌بندی منو</h4>
+        <ul><li><a href="menu.html">پیش‌غذا</a></li><li><a href="menu.html">غذای اصلی</a></li><li><a href="menu.html">دسر</a></li><li><a href="menu.html">نوشیدنی</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>تماس با ما</h4>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i> خیابان ولیعصر، تهران</div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i> ۰۲۱-۸۸۸۸۴۴۴۴</div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i> ش تا پ: ۱۱ صبح - ۱۱ شب</div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© ۱۴۰۳ سیموتو. تمام حقوق محفوظ است.</p></div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>
+  document.getElementById('reservationForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    this.style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+  });
+</script>
+</body>
+</html>
